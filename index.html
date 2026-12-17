@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>!𝖆𝖑𝖉𝖔𝖘𝖗𝖎 | Bot Dashboard</title>
+  <style>
+    :root{color-scheme:dark;--red:#e32636;--bg:#090909;--panel:#151515;--muted:#aaa}
+    *{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0,#310b10 0,transparent 35%),var(--bg);color:#fff;font-family:Arial,sans-serif}
+    header{display:flex;justify-content:space-between;align-items:center;padding:22px 7%;border-bottom:1px solid #292020}
+    .brand{font-weight:800;font-size:23px;color:#fff}.brand span{color:var(--red)}
+    button,.btn{background:var(--red);color:#fff;border:0;border-radius:9px;padding:12px 18px;font-weight:700;cursor:pointer;text-decoration:none}
+    .ghost{background:#211416;border:1px solid #69212a}
+    main{max-width:1050px;margin:75px auto;padding:0 24px}.hero{text-align:center;padding:55px 0 65px}
+    .tag{color:#ff6874;background:#2a1014;border:1px solid #64232c;padding:8px 13px;border-radius:30px;display:inline-block}
+    h1{font-size:clamp(38px,7vw,68px);margin:22px 0 12px}.red{color:var(--red)}
+    p{color:var(--muted);line-height:1.8}.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin-top:20px}
+    .card{background:linear-gradient(145deg,#191919,#101010);border:1px solid #302124;border-radius:15px;padding:22px}
+    .card h3{margin:0 0 8px}.card p{margin:0;font-size:14px}
+    footer{text-align:center;color:#777;border-top:1px solid #292020;padding:28px;margin-top:70px}
+    .topline{height:3px;background:linear-gradient(90deg,transparent,var(--red),transparent)}
+  </style>
+</head>
+<body>
+<div class="topline"></div>
+<header><div class="brand">!<span>𝖆𝖑𝖉𝖔𝖘𝖗𝖎</span></div><button class="ghost" id="lang">English</button></header>
+<main>
+  <section class="hero">
+    <span class="tag" id="tag">بوت ديسكورد متعدد الاستخدامات</span>
+    <h1>!𝖆𝖑𝖉𝖔𝖘𝖗𝖎 <span class="red">BOT</span></h1>
+    <p id="intro">إدارة سيرفرك وحمايته وتنظيمه من مكان واحد. لوحة التحكم وتسجيل دخول ديسكورد سيتم تفعيلهما في مرحلة الربط.</p>
+    <div class="actions"><a class="btn" href="#features" id="explore">استكشف المميزات</a><a class="btn ghost" href="#status" id="statusBtn">حالة المشروع</a></div>
+  </section>
+  <section id="features"><h2 id="featuresTitle">المميزات</h2><div class="grid">
+    <article class="card"><h3 id="m1">الإدارة</h3><p id="d1">أوامر الحظر والطرد والإسكات وتنظيف المحادثة.</p></article>
+    <article class="card"><h3 id="m2">الحماية</h3><p id="d2">أدوات لمكافحة السبام والروابط المشبوهة.</p></article>
+    <article class="card"><h3 id="m3">الترحيب</h3><p id="d3">رسائل ترحيب ومغادرة قابلة للتخصيص.</p></article>
+    <article class="card"><h3 id="m4">التذاكر</h3><p id="d4">تنظيم طلبات الدعم الفني داخل السيرفر.</p></article>
+    <article class="card"><h3 id="m5">المستويات</h3><p id="d5">نظام خبرة وترتيب للأعضاء.</p></article>
+    <article class="card"><h3 id="m6">السجلات</h3><p id="d6">متابعة أحداث السيرفر في قنوات مخصصة.</p></article>
+  </div></section>
+  <section id="status" style="margin-top:42px"><article class="card"><h3 id="statusTitle">حالة المشروع</h3><p id="statusText">هذه نسخة تعريفية أولية. لم يتم بعد ربطها ببوت ديسكورد أو تسجيل دخول OAuth2.</p></article></section>
+</main>
+<footer>© 2026 !𝖆𝖑𝖉𝖔𝖘𝖗𝖎 — <span id="foot">صُنع لمجتمعك</span></footer>
+<script>
+let en=false;document.getElementById('lang').onclick=()=>{en=!en;document.documentElement.lang=en?'en':'ar';document.documentElement.dir=en?'ltr':'rtl';document.getElementById('lang').textContent=en?'العربية':'English';
+const t={tag:['Multi-purpose Discord Bot','بوت ديسكورد متعدد الاستخدامات'],intro:['Manage, protect, and organize your server from one place. Dashboard and Discord login will be enabled during integration.','إدارة سيرفرك وحمايته وتنظيمه من مكان واحد. لوحة التحكم وتسجيل دخول ديسكورد سيتم تفعيلهما في مرحلة الربط.'],explore:['Explore features','استكشف المميزات'],statusBtn:['Project status','حالة المشروع'],featuresTitle:['Features','المميزات'],m1:['Moderation','الإدارة'],d1:['Ban, kick, mute, and clear commands.','أوامر الحظر والطرد والإسكات وتنظيف المحادثة.'],m2:['Protection','الحماية'],d2:['Tools to help prevent spam and suspicious links.','أدوات لمكافحة السبام والروابط المشبوهة.'],m3:['Welcome','الترحيب'],d3:['Customizable welcome and goodbye messages.','رسائل ترحيب ومغادرة قابلة للتخصيص.'],m4:['Tickets','التذاكر'],d4:['Organize support requests in your server.','تنظيم طلبات الدعم الفني داخل السيرفر.'],m5:['Levels','المستويات'],d5:['XP and member leaderboard.','نظام خبرة وترتيب للأعضاء.'],m6:['Logs','السجلات'],d6:['Track server events in selected channels.','متابعة أحداث السيرفر في قنوات مخصصة.'],statusTitle:['Project status','حالة المشروع'],statusText:['This is an initial landing page. Discord bot integration and OAuth2 login are not connected yet.','هذه نسخة تعريفية أولية. لم يتم بعد ربطها ببوت ديسكورد أو تسجيل دخول OAuth2.'],foot:['Made for your community','صُنع لمجتمعك']};
+for(const [id,v] of Object.entries(t))document.getElementById(id).textContent=v[en?0:1];};
+</script>
+</body></html>
